@@ -2,6 +2,12 @@
 
 A tool that crawls the Wireshark SampleCaptures wiki, downloads all sample capture files, and organizes them into directories by section/protocol. If a directory contains files with descriptions on the wiki, the tool also generates a README.md in that directory with the collected notes.
 
+## Browse the captures online
+
+If you only need the packet captures (without running this tool), browse and download the aggregated collection directly on GitHub:
+
+- SampleCaptures: https://github.com/briliant-ben/SampleCaptures
+
 ### Features
 - **Full coverage**: Supports `.pcapng`, `.pcap`, `.cap` and compressed forms (`.gz`, `.xz`, `.bz2`).
 - **Categorized layout**: Uses page structure to group files: `H2` as top-level directories; within “Specific Protocols and Protocol Families”, `H3/H4` become subdirectories.
