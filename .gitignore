@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.uv/
+.dist/
+/build/
+/dist/
+.eggs/
+*.egg-info/
+.env
+.envrc
+.mypy_cache/
+.pytest_cache/
+
+# downloads
+downloads/
